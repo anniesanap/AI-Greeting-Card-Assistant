@@ -1,4 +1,6 @@
-# Project Description
+# AI Card Assistant
+
+## Project Description
 
 This application demonstrates how LLMs can automate writing by generating personalized greeting card messages based on user inputs such as recipient, occasion and tone. Using Google’s Gemini model, the application produces unique, context-aware messages tailored to different scenario and different people.
 Note: This project uses Streamlit Secrets (.streamlit/secrets.toml) to securely store the Gemini API key. The secrets file is excluded from version control and must be created locally before running the application.
@@ -9,7 +11,7 @@ Note: This project uses Streamlit Secrets (.streamlit/secrets.toml) to securely 
 
 •	Helps users who struggle expressing their thoughts or emotions on paper.
 
-# Features
+## Features
 
 Recipient Personalisation – Tailor messages for different recipients
 
@@ -19,7 +21,7 @@ Tone Selection – Choose the tone of the greeting card between humour, heartfel
 
 Fast Generation – Generates greeting card content within seconds.
 
-# Technical Highlights
+## Technical Highlights
 
 •	Developed using Python and Streamlit.
 
@@ -31,7 +33,7 @@ Fast Generation – Generates greeting card content within seconds.
 
 •	Designed a clean, interactive web interface for an improved user experience.
 
-# Installation
+## Installation
 
 (requirement.txt contains all the libraries)
 1.	Clone the repository
@@ -52,12 +54,12 @@ Fast Generation – Generates greeting card content within seconds.
 
 (Note: To run simple use ‘streamlit run app.py’)
 
-# Screenshot of UI
+## Screenshot of UI
 
  <img width="1845" height="798" alt="Screenshot 2026-07-13 141447" src="https://github.com/user-attachments/assets/b9ab7ddf-bbe7-433c-a859-c6462cea4353" />
 
 
-# Future Improvements
+## Future Improvements
 
 •	Improve the user interface by adding a more visually appealing design with Streamlit. 
 
